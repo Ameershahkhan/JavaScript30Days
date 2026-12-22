@@ -72,6 +72,13 @@
 
     // 5. Sort the inventors by years lived
 
+    const sortInventorByLifeSpan = inventors.sort((inventor1, inventor2) => {
+      const inventor1LifeSpan = inventor1.passed - inventor1.year;
+      const inventor2LifeSpan = inventor2.passed - inventor2.year;
+      return inventor1LifeSpan > inventor2LifeSpan ? -1 : -1;
+    });
+
+    console.table(sortInventorByLifeSpan);
 
     // 6. create a list of Boulevards in Paris that contain 'de' anywhere in the name
     // https://en.wikipedia.org/wiki/Category:Boulevards_in_Paris
