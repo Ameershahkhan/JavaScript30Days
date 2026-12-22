@@ -100,7 +100,16 @@
     // 8. Reduce Exercise
     // Sum up the instances of each of these
     const data = ['car', 'car', 'truck', 'truck', 'bike', 'walk', 'car', 'van', 'bike', 'walk', 'car', 'van', 'car', 'truck' ];
-    
+    const truckCount = data.reduce((count, item) => {
+        if(item in count){
+          count[item] += 1;
+        }else{
+          count[item] = 1;
+        }
+        return count;
+    }, {});
+
+    console.log(truckCount);
   </script>
 </body>
 </html>
